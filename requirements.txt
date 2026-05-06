@@ -1,0 +1,11 @@
+pyscf>=2.4
+sympy>=1.12
+numpy
+scipy
+jax
+jaxlib
+ase
+h5py
+google-genai
+matplotlib
+n2v
